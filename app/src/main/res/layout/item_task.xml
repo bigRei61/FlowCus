@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="#828282"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <RadioButton
+            android:id="@+id/taskCheckbox"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginEnd="12dp"
+            android:button="@drawable/ic_circle_selector"
+            android:background="@android:color/transparent"/>
+
+        <TextView
+            android:id="@+id/tvPriorityLabel"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"/>
+
+        <View
+            android:id="@+id/priorityBar"
+            android:layout_width="5dp"
+            android:layout_height="40dp"
+            android:layout_toStartOf="@id/tvPriorityLabel"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTaskName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/taskCheckbox"
+            android:layout_toStartOf="@id/priorityBar"
+            android:layout_marginEnd="8dp"
+            android:text="Task 1"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="#1A1A1A"/>
+
+        <TextView
+            android:id="@+id/tvDeadline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTaskName"
+            android:layout_toEndOf="@id/taskCheckbox"
+            android:textSize="13sp"
+            android:textColor="#fbff8c"
+            android:textStyle="normal"
+            android:layout_marginTop="2dp"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

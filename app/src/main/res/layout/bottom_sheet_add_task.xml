@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="#CCCCCC"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New Task"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Task"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="#1A1A1A"/>
+
+    <EditText
+        android:id="@+id/inputTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="What needs to be done?"
+        android:inputType="text"
+        android:background="@drawable/input_bg"
+        android:padding="12dp"
+        android:textColor="#1A1A1A"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="#1A1A1A"/>
+
+    <RadioGroup
+        android:id="@+id/categoryGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp">
+
+        <RadioButton
+            android:id="@+id/catWork"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Work"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"
+            android:layout_marginEnd="6dp"/>
+
+        <RadioButton
+            android:id="@+id/catHome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Home"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"
+            android:layout_marginEnd="6dp"/>
+
+        <RadioButton
+            android:id="@+id/catPersonal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Personal"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Priority"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="#1A1A1A"/>
+
+    <RadioGroup
+        android:id="@+id/priorityGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp">
+
+        <RadioButton
+            android:id="@+id/priority1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Low"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"
+            android:layout_marginEnd="6dp"/>
+
+        <RadioButton
+            android:id="@+id/priority2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Medium"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"
+            android:layout_marginEnd="6dp"/>
+
+        <RadioButton
+            android:id="@+id/priority3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="High"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/radio_selector"
+            android:padding="10dp"
+            android:textColor="#1A1A1A"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Deadline"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="#1A1A1A"/>
+
+    <Button
+        android:id="@+id/btnPickDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pick a date"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#F0F0F0"
+        android:textColor="#1A1A1A"/>
+
+    <Button
+        android:id="@+id/btnAddTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Task"
+        android:backgroundTint="#fbff98"
+        android:textColor="#1A1A1A"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>
